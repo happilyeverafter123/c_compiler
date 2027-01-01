@@ -51,6 +51,19 @@ struct Node {
   int offset; // kindがND_LVARの時だけ使う
 };
 
+typedef struct LVar LVar;
+
+// ローカル変数の型
+struct LVar {
+  LVar *next; // 次の変数かNULL
+  char *name; // 変数の名前
+  int len;    // 名前の長さ
+  int offset; // RBPからのオフセット
+};
+
+// ローカル変数
+extern LVar *locals;
+
 // 現在見ているトークン
 extern Token *token;
 

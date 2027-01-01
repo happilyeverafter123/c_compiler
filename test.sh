@@ -25,5 +25,8 @@ assert 15 "5*(9-6);"
 assert 4 "(3+5)/2;"
 assert 15 "-3*-5;"
 assert 20 "(-1*2)*(2*-5);"
+assert 3 "a=3; a;"
+assert 3 "foo=3; foo;"
+assert 6 "foo=1; bar=2 + 3; foo+bar;"
 
 echo OK
