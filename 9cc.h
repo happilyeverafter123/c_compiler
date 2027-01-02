@@ -11,6 +11,7 @@ typedef enum {
   TK_IDENT, // 識別子
   TK_NUM, // 整数
   TK_EOF, // 入力の終わり
+  TK_RETURN, // return文
 } TokenKind;
 
 typedef struct Token Token;
@@ -38,6 +39,7 @@ typedef enum {
   ND_RE, // >=
   ND_LVAR, // ローカル変数
   ND_NUM, // 整数
+  ND_RETURN, // return文
 } NodeKind;
 
 typedef struct Node Node;
